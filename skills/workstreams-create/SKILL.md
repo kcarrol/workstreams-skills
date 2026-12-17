@@ -20,3 +20,5 @@ Draft a plain-language overview with the outcome, evidence, exclusions, constrai
 Use the project's existing format. Otherwise give each phase a stable ID and record its starting state, prerequisites, affected areas, proposed changes, risks, acceptance checks and verification method. Include a failure case. Link each criterion to its source or label it proposed.
 
 Prefer “With zero matches, the export button explains why it is disabled” over “Improve export UX.” Check that each dependency is available before its consumer and each criterion can be observed independently. Flag assumptions that block execution. Return the spec for review without starting implementation.
+
+**Records:** use the project's own. If it has none, keep each workstream in `workstreams/<slug>/`: `README.md` (outcome and phases), `phase-<n>-<slug>.md`, `DECISIONS.md` and `TEST-RUNS.md`, the last two appended to, never rewritten. A decision entry has an ID, the decision, why, its status (live, or superseded by a later ID) and the phases it affects. Research notes go in `thoughts/<slug>.md`, intake findings in `intake/<date>-<slug>.md`.

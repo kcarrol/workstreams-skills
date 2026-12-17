@@ -13,3 +13,5 @@ Read the current note, its sources and prior responses. Identify what is open no
 - Draft a short response with the claim, the reviewer's point, supporting evidence and what remains open. If nothing new was offered, say so and stop.
 
 Leave the original note intact. Show the reviewer the draft before any authorized posting. Do not infer endorsement from silence.
+
+**Records:** use the project's own. If it has none, keep each workstream in `workstreams/<slug>/`: `README.md` (outcome and phases), `phase-<n>-<slug>.md`, `DECISIONS.md` and `TEST-RUNS.md`, the last two appended to, never rewritten. A decision entry has an ID, the decision, why, its status (live, or superseded by a later ID) and the phases it affects. Research notes go in `thoughts/<slug>.md`, intake findings in `intake/<date>-<slug>.md`.

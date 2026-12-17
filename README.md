@@ -22,7 +22,7 @@ Decision D1 says disable export at zero. Phase 2 still expects a zero-row CSV.
 The help page says export always works. Return a handoff in chat only.
 ```
 
-[See how the team got here and compare your result](EXAMPLE.md).
+[See how the team got here and compare your result](EXAMPLE.md), or run `review` or `finalize` on the same case [as files](example/).
 
 ## Pick a starting point
 
@@ -52,8 +52,8 @@ mkdir -p /path/to/project/.claude/skills && cp -Rn skills/workstreams-* /path/to
 
 Start a fresh session in your project and ask “Use workstreams-review on our export spec. Which phase can we start, and what evidence is missing?” You can also point an agent directly at any local SKILL.md.
 
-Keep the spec, decisions and test results together in a project folder or issue. Give the next session those records. The skills supply instructions. Your agent supplies file access, tools and permissions. If you're working in chat, save the handoff yourself. Remove sensitive details before sharing examples.
+Keep the spec, decisions and test results together, and give the next session those records. If your project has no place for them yet, the skills use [a simple layout](CONVENTIONS.md): a folder per workstream with its phases, an append-only `DECISIONS.md` and an append-only `TEST-RUNS.md`. The [example folder](example/) is kept that way, so you can point your agent at it. The skills supply instructions. Your agent supplies file access, tools and permissions. If you're working in chat, save the handoff yourself. Remove sensitive details before sharing examples.
 
 ## Origin
 
-A personal, [MIT-licensed](LICENSE) adaptation of the nine skills described in [Fathym Workstreams](https://www.fathym.com/workstreams). This snapshot distills the Power AI prompts into portable instructions. It runs without fAI, an issue tracker or a specific project layout. It does not sync with upstream releases.
+A personal, [MIT-licensed](LICENSE) adaptation of the nine skills described in [Fathym Workstreams](https://www.fathym.com/workstreams). This snapshot distills the skills fAI serves into portable instructions. It runs without fAI, an issue tracker or a specific project layout. It does not sync with upstream releases.

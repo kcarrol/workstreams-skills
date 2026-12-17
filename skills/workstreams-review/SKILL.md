@@ -16,3 +16,5 @@ Review in dependency order. Adapt the check to the state of each unit.
 For each finding give severity, location, evidence, consequence and the smallest question or correction that would resolve it. Distinguish verified blockers from suspected risks. Explain what you could not check.
 
 Return a verdict per unit (ready, blocked or needs evidence) and identify the first executable phase. A clean review grants no permission to build. Leave the spec unchanged.
+
+**Records:** use the project's own. If it has none, keep each workstream in `workstreams/<slug>/`: `README.md` (outcome and phases), `phase-<n>-<slug>.md`, `DECISIONS.md` and `TEST-RUNS.md`, the last two appended to, never rewritten. A decision entry has an ID, the decision, why, its status (live, or superseded by a later ID) and the phases it affects. Research notes go in `thoughts/<slug>.md`, intake findings in `intake/<date>-<slug>.md`.

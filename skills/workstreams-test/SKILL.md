@@ -14,3 +14,5 @@ Run the available checks. For a visual claim inspect the rendered result. For a 
 Append a dated run report with version, environment and a row per check. Include ID, expected, actual, evidence and status (pass, fail, blocked or unrun). Preserve earlier attempts. For failures give minimal reproduction steps and impact. Claim a regression only with a verified earlier success under comparable conditions.
 
 Report gaps and the next retest. Keep issue filing separate from the report.
+
+**Records:** use the project's own. If it has none, keep each workstream in `workstreams/<slug>/`: `README.md` (outcome and phases), `phase-<n>-<slug>.md`, `DECISIONS.md` and `TEST-RUNS.md`, the last two appended to, never rewritten. A decision entry has an ID, the decision, why, its status (live, or superseded by a later ID) and the phases it affects. Research notes go in `thoughts/<slug>.md`, intake findings in `intake/<date>-<slug>.md`.
