@@ -26,11 +26,20 @@ One entry per decision in `DECISIONS.md`, newest at the bottom:
 ## D1: Disable export at zero rows (2026-12-15)
 
 - **Why:** templates are available separately; an empty file confuses people (S1, R1).
-- **Status:** live
 - **Affects:** P1 (C1, C2)
 ```
 
-A decision is never edited away. When a later one replaces it, set its status to `superseded by D4` and add D4 below. That history is what lets `finalize` and `review` find a pending phase that still assumes the old answer.
+A later decision that replaces it is a new entry, not an edit:
+
+```markdown
+## D4: Allow an empty export with a warning (2027-01-20)
+
+- **Supersedes:** D1
+- **Why:** …
+- **Affects:** P1 (C1, C2)
+```
+
+Nothing above the newest entry is ever changed. A decision is live until a later entry supersedes it, so to see whether D1 still stands, read down the file. That history is what lets `finalize` and `review` find a pending phase that still assumes the old answer.
 
 ## A test run
 

@@ -15,4 +15,4 @@ Read the approved phase, related decisions, project instructions, current diff a
 
 End with changed artifacts, checks, unresolved risks and the next verification step. Keep later phases and release actions outside this run.
 
-**Records:** use the project's own. If it has none, keep each workstream in `workstreams/<slug>/`: `README.md` (outcome and phases), `phase-<n>-<slug>.md`, `DECISIONS.md` and `TEST-RUNS.md`, the last two appended to, never rewritten. A decision entry has an ID, the decision, why, its status (live, or superseded by a later ID) and the phases it affects. Research notes go in `thoughts/<slug>.md`, intake findings in `intake/<date>-<slug>.md`.
+**Records:** use the project's own. If it has none, keep each workstream in `workstreams/<slug>/`: `README.md` (outcome and phases), `phase-<n>-<slug>.md`, `DECISIONS.md` and `TEST-RUNS.md`, the last two appended to, never rewritten. A decision entry has an ID, the decision, why, the phases it affects and any earlier decision it supersedes; it stays live until a later entry supersedes it. Research notes go in `thoughts/<slug>.md`, intake findings in `intake/<date>-<slug>.md`.

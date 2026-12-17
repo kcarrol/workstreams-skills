@@ -4,7 +4,7 @@ The [worked example](../EXAMPLE.md) as files, kept the [usual way](../CONVENTION
 
 Point your agent at this folder and try:
 
-- "Use workstreams-review on `example/workstreams/export`. Which phase can we start?"
+- "Use workstreams-review on `example/workstreams/export`. What can we work on next?"
 - "Use workstreams-finalize on phase 1 of `example/workstreams/export`. Can we ship B?"
 
 Then compare what it finds with the Specs and Creation sections of the [worked example](../EXAMPLE.md).
