@@ -6,6 +6,8 @@ title: Workstreams skills
 
 Nine Markdown skills for working with an AI agent from the first customer report through release. Use one on its own or pass the results from one stage to the next.
 
+This is a snapshot to try, not the full set. [fAI](https://www.fathym.com/fai) serves the full Workstreams skills inside Claude Code, Codex and other AI tools.
+
 The useful part comes on the second pass. If you decide today that an empty export should be disabled, tomorrow's agent can spot the old plan that still promises an empty file.
 
 ## Try it in one prompt
@@ -48,6 +50,16 @@ mkdir -p /path/to/project/.agents/skills && cp -Rn skills/workstreams-* /path/to
 
 # Claude Code
 mkdir -p /path/to/project/.claude/skills && cp -Rn skills/workstreams-* /path/to/project/.claude/skills/
+```
+
+On Windows, in PowerShell (these also skip existing files):
+
+```powershell
+# Codex
+robocopy skills C:\path\to\project\.agents\skills /E /XC /XN /XO
+
+# Claude Code
+robocopy skills C:\path\to\project\.claude\skills /E /XC /XN /XO
 ```
 
 Start a fresh session in your project and ask “Use workstreams-review on our export spec. Which phase can we start, and what evidence is missing?” You can also point an agent directly at any local SKILL.md.
