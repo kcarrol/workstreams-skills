@@ -4,6 +4,8 @@ title: Workstreams skills
 
 # Workstreams skills
 
+> **Moved to [fathym/workstreams-skills](https://github.com/fathym/workstreams-skills).** This copy is archived.
+
 Nine Markdown skills for working with an AI agent from the first customer report through release. Use one on its own or pass the results from one stage to the next.
 
 This is a snapshot to try, not the full set. [fAI](https://www.fathym.com/fai) serves the full Workstreams skills inside Claude Code, Codex and other AI tools.
